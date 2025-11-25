@@ -1,0 +1,82 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background-color: #0d0d0d;
+  color: #f9f6f6 !important;
+}
+.loading {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background-color: #272b30e3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loader {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 4px solid #fff;
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  position: relative;
+  color: #09c;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.meal:hover .meal-layer {
+  top: 0;
+}
+.meal-layer {
+  width: 100%;
+  height: 100%;
+  background-color: #f9f6f6ca;
+  top: 100%;
+  transition: 0.5s;
+  color: black !important;
+}
+.cursor-pointer {
+  cursor: pointer !important;
+}
+.side-nav-menu {
+  z-index: 999;
+  left: -250px;
+  transition: left 0.5s; 
+}
+.nav-tab {
+  width: 250px;
+  background-color: #000;
+  color: #fff;
+}
+.nav-header {
+  background-color: #f8f9fa; 
+  color: #000 !important;
+  width: 60px;
+}
+.nav-tab .links ul li {
+  font-size: 16px;
+  padding-top: 20px; 
+  top: 300px;  
+  transition: top 0.5s; 
+}
+.nav-tab .links ul li:hover {
+  color: #e65a50;
+}
+.open-close-icon {
+  cursor: pointer;
+}
+.container {
+  padding-left: 60px;
+}
